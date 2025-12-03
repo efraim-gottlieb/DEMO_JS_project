@@ -21,3 +21,12 @@ const getAllReports = (sorted= true) => {
     }
 }
 
+const getReportById = (id) => {
+    // search for report with matching id and throw error if not found
+    const report = DB.find(r => r.id === id);
+    if (!report) {
+        throw new Error(`Report with id ${id} not found`);
+    }
+    return report;
+}
+
