@@ -12,5 +12,12 @@ const createReport = (id, terroristName ='Muhammad — unknown last name', weapo
     DB.push(report);
     return report;
 }
-let a = input('Enter')
-console.log(a)
+const getAllReports = (sorted = true) => {\
+    if (sorted) {
+        return DB.sort((a, b) => a.terroristName.localeCompare(b.terroristName));
+    }
+    else {
+        return DB;
+    }
+}
+
