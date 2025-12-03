@@ -1,3 +1,4 @@
+import input from 'analiza-sync';
 import DB from './data/db.js';
 import { generateAlphanumericId as idGenerator } from './utils/id_generator.js';
 
@@ -11,3 +12,5 @@ const createReport = (id, terroristName ='Muhammad — unknown last name', weapo
     DB.push(report);
     return report;
 }
+let a = input('Enter')
+console.log(a)
