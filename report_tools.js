@@ -12,9 +12,9 @@ const createReport = (id, terroristName ='Muhammad — unknown last name', weapo
     DB.push(report);
     return report;
 }
-const getAllReports = (sorted = true) => {\
+const getAllReports = (sorted= true) => {
     if (sorted) {
-        return DB.sort((a, b) => a.terroristName.localeCompare(b.terroristName));
+        return DB.sort((a,b) => a.id.localeCompare(b.id));
     }
     else {
         return DB;
